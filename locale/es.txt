@@ -1,0 +1,255 @@
+#: locale=es
+
+## Acción
+
+### URL
+LinkBehaviour_58B5C85A_4DEE_EE09_41B9_070192D2C786.source = https://thonet.cl/
+LinkBehaviour_6CD08955_4807_1A9A_4198_8A5B9CD1C4B3.source = https://thonet.cl/
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.720758260012!2d-70.5444765243088!3d-33.45658097338716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662ce11131eb7d9%3A0xb7d7665f11715b86!2sLos%20Herreros%208732%2C%207880030%20La%20Reina%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1sen!2scl!4v1766450217958!5m2!1sen!2scl" width="600" height="450" frameborder="0" style="border:0" allowfullscreen>
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.720758260012!2d-70.5444765243088!3d-33.45658097338716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662ce11131eb7d9%3A0xb7d7665f11715b86!2sLos%20Herreros%208732%2C%207880030%20La%20Reina%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1sen!2scl!4v1766450217958!5m2!1sen!2scl" width="600" height="450" frameborder="0" style="border:0" allowfullscreen>
+
+## Media
+
+### Título
+panorama_3C09DC53_291E_ED03_4195_DB492B760B67.label = IMG_20251127_072326_00_300
+panorama_3B399685_291E_FD07_41BF_8260249598A8.label = IMG_20251127_072350_00_301
+panorama_3B3B207B_291E_D503_41B4_0FDFE0197A2D.label = IMG_20251127_072427_00_302
+panorama_3B3B7A82_291E_D5FC_41C0_481FA35D0B48.label = IMG_20251127_072447_00_303
+panorama_3B3B3482_291E_BDFD_4193_F180A91D1BC0.label = IMG_20251127_072514_00_304
+panorama_3B3B6E8F_291E_AD03_41B4_387F917E66B5.label = IMG_20251127_072548_00_305
+panorama_3B24D8D3_2901_551C_41A1_494327B47FE6.label = IMG_20251127_072627_00_306
+panorama_3B24D2AD_2901_7504_41C1_20D3A43A16DC.label = IMG_20251127_072652_00_307
+panorama_3B251CA3_2901_6D03_4170_E8546A9647B1.label = IMG_20251127_072719_00_308
+panorama_3B24F6CB_2901_5D0C_419B_721AA187253D.label = IMG_20251127_072749_00_309
+panorama_3B24C0DD_2901_B504_41B9_E9AB53A7526B.label = IMG_20251127_072827_00_310
+panorama_3B24DB3E_2901_AB04_4191_D5FFE8DB8B5E.label = IMG_20251127_072901_00_311
+panorama_3B255543_2901_DF7C_41C4_7059B0170E91.label = IMG_20251127_072927_00_312
+panorama_3B24AF39_2901_EB0F_41B9_10422A82A5D0.label = IMG_20251127_073004_00_313
+panorama_3B251941_2901_F77C_41C2_3447B76ECD8D.label = IMG_20251127_073101_00_314
+panorama_3B2553A5_2901_DB07_419A_1F82F817ABB7.label = IMG_20251127_073135_00_315
+panorama_3B250DB0_2901_AF1C_41A3_F9FCFF54C914.label = IMG_20251127_073203_00_316
+panorama_3B2547B8_2901_BB0C_41C0_5C6208A6CD1A.label = IMG_20251127_073234_00_317
+panorama_3B25E244_2901_5504_41B6_26D6EA066BE8.label = IMG_20251127_074908_00_318
+panorama_3B25DC55_2901_6D07_41BF_30634A5DE8FB.label = IMG_20251127_074943_00_319
+panorama_3B250641_2901_7D7F_4199_49DE97F86030.label = IMG_20251127_075011_00_320
+panorama_3B25F031_2901_551F_41BB_771CFBC33712.label = IMG_20251127_075038_00_321
+panorama_3B253A1B_2901_5503_41A5_C0D739AEB790.label = IMG_20251127_075110_00_322
+panorama_3B25C3EB_2902_BB03_4195_43A9EDDE13A2.label = IMG_20251127_075148_00_323
+panorama_3B256DD7_2902_AF03_41BE_678B2E9781E0.label = IMG_20251127_075223_00_324
+panorama_3B2567EC_2902_DB05_4186_A41684F90B36.label = IMG_20251127_075249_00_325
+panorama_3B2501E2_2902_F73D_419D_9853C7663505.label = IMG_20251127_075320_00_326
+panorama_3B257BEA_2902_EB0C_41B2_0610E2E4FED0.label = IMG_20251127_075359_00_327
+panorama_3B25363F_2902_DD04_41BF_D07B25106403.label = IMG_20251127_075438_00_328
+panorama_3B253029_2902_B50F_4192_354C540363BB.label = IMG_20251127_075507_00_329
+panorama_3B250A08_2902_B50D_41A5_4B41E196E765.label = IMG_20251127_075537_00_330
+panorama_3B24E3EF_2903_5B03_41BE_C5E096639AB6.label = IMG_20251127_075712_00_331
+panorama_3B272DC9_2903_6F0C_419C_116CCDD58DB4.label = IMG_20251127_075745_00_332
+panorama_3B24C786_2903_7B05_41BE_0C0D3FD56834.label = IMG_20251127_075827_00_333
+panorama_3B271140_2903_577D_417C_918E49DEAB68.label = IMG_20251127_075906_00_334
+panorama_3B272AC1_2903_557F_41BA_0991106EC832.label = IMG_20251127_075938_00_335
+panorama_3B27654E_2903_BF04_41C0_E7154074593D.label = IMG_20251127_080012_00_336
+panorama_3B271F2E_2903_AB05_41B5_BA00A5461AD0.label = IMG_20251127_080046_00_337
+panorama_3B2718E7_2903_D504_41A3_B1FCE1FCCED7.label = IMG_20251127_080119_00_338
+panorama_3B2702CD_2903_F504_41C1_C7D7C4257123.label = IMG_20251127_080245_00_339
+panorama_3B272C78_2903_ED0D_4196_599A166E11EB.label = IMG_20251127_080325_00_340
+panorama_3B273621_2903_DD3F_41C4_7A9A54C3CABB.label = IMG_20251127_080355_00_341
+panorama_3B27EFE6_2903_AB04_41A6_14456E002D68.label = IMG_20251127_080424_00_342
+panorama_3B2719B6_2903_B704_41A3_42D7044917BC.label = IMG_20251127_080454_00_343
+panorama_3B27434C_2903_5B05_41A1_ACF6C6B05EA3.label = IMG_20251127_080530_00_344
+panorama_3B270DB3_2903_6F03_41C2_75DCCC7A726B.label = IMG_20251127_080601_00_345
+panorama_3B27276B_2903_7B0C_4168_BE14AF2C6802.label = IMG_20251127_080629_00_346
+panorama_3B27014F_2903_5703_41C2_51FD2E04B94D.label = IMG_20251127_080657_00_347
+panorama_3B275B13_2902_AB1C_41B2_65E8559F0DA9.label = IMG_20251127_080727_00_348
+panorama_3B276579_2902_BF0F_41C0_6DC3BF39C3CD.label = IMG_20251127_080756_00_349
+panorama_3B26AF53_2902_AB1C_41BE_B82EDA5D384D.label = IMG_20251127_080855_00_350
+panorama_3B271911_2902_D71C_41C1_DBB943784585.label = IMG_20251127_080921_00_351
+panorama_3B26C2FD_2902_F507_4164_7199ECD4DEA9.label = IMG_20251127_080950_00_352
+panorama_3B270CBC_2902_ED05_41BE_E19D5DC88AE8.label = IMG_20251127_081038_00_353
+panorama_3B26A696_2902_DD04_41B3_E426A6C78B02.label = IMG_20251127_081112_00_354
+panorama_3B26B053_2902_B51C_418F_831C14663D4A.label = IMG_20251127_081143_00_355
+panorama_3B268A4E_2902_B505_4199_157E1A3D3B86.label = IMG_20251127_081216_00_356
+panorama_3B254424_2901_5D04_41B5_E4DCC6EAB582.label = IMG_20251127_081333_00_357
+panorama_3B257DF8_2901_6F0D_41C3_A76BD0393843.label = IMG_20251127_081402_00_358
+panorama_3B254795_2901_7B07_41B1_92DD47E62094.label = IMG_20251127_081435_00_359
+panorama_3B25B15A_2901_570D_41B4_90F1383290D1.label = IMG_20251127_081506_00_360
+panorama_3B255B56_2901_AB04_41B2_4C919D4D1424.label = IMG_20251127_081541_00_361
+panorama_3B259544_2901_BF05_41B9_364B3C0EB744.label = IMG_20251127_081614_00_362
+panorama_3B254F09_2901_AB0C_41B0_FAE6FB846CF1.label = IMG_20251127_081645_00_363
+panorama_3B25A974_2901_D704_41A7_3D5E4589D862.label = IMG_20251127_081724_00_364
+panorama_3B25933C_2901_FB05_419F_125954934DD4.label = IMG_20251127_081754_00_365
+panorama_3B25AD22_2901_EF3D_41C1_F7746790A887.label = IMG_20251127_081825_00_366
+panorama_3B25B6C5_2901_DD07_41AD_555A34B81BCC.label = IMG_20251127_081854_00_367
+panorama_3B2A7089_2901_B50C_41A7_E74BA0572196.label = IMG_20251127_081925_00_368
+panorama_3B25BA7B_2901_B503_41C0_C7E4C11BEB23.label = IMG_20251127_081954_00_369
+panorama_3B2A8488_2901_5D0C_41BB_D2378503173F.label = IMG_20251127_082020_00_370
+panorama_3B257EE0_2901_6D3C_41B6_B9BB13823A8F.label = IMG_20251127_082053_00_371
+panorama_3B2AA8B5_2901_7504_41C1_1D3D5E2F831B.label = IMG_20251127_082128_00_372
+panorama_3B2AA2FE_2901_5504_4183_178B6479D78B.label = IMG_20251127_082202_00_373
+panorama_3B2AFCB0_2906_AD1D_4191_1895A9315585.label = IMG_20251127_082235_00_374
+panorama_3B2A9687_2906_BD04_41C2_71D339CC1ABF.label = IMG_20251127_082307_00_375
+panorama_3B2A907B_2906_D503_41A4_C266641EAC5A.label = IMG_20251127_082334_00_376
+panorama_3B2ADA4B_2906_D503_41B2_68714E7B172B.label = IMG_20251127_082359_00_377
+panorama_3B2AB441_2906_FD7F_41B3_65AC8A8CB5A5.label = IMG_20251127_082425_00_378
+panorama_3B2AAE39_2906_ED0C_41B7_7425E962263A.label = IMG_20251127_082451_00_379
+panorama_3B2A5801_2906_D4FF_41C3_BAA987816304.label = IMG_20251127_082519_00_380
+panorama_3B2A91B5_2906_B704_41A2_A7DCD6F870DF.label = IMG_20251127_082554_00_381
+panorama_3B2A5B72_2906_AB1D_4191_C886708651E4.label = IMG_20251127_082624_00_382
+panorama_3B2B8537_2907_5F04_41BC_E10C21B938F1.label = IMG_20251127_082705_00_383
+panorama_3B2BDF0C_2907_6B05_41C3_6697B426042D.label = IMG_20251127_082740_00_384
+panorama_3B2BD892_2907_751D_41BE_B7A49EC2D9B5.label = IMG_20251127_082818_00_385
+panorama_3B2BD22F_2907_5504_41B8_1E553B107401.label = IMG_20251127_082858_00_386
+panorama_3B2BFBB6_2907_AB05_41B7_C014081D666E.label = IMG_20251127_082951_00_387
+panorama_3B2A357A_2907_BF0C_41B5_5ACD3BF79486.label = IMG_20251127_083017_00_388
+panorama_3B2BCF3F_2907_AB04_41A4_AFF443287258.label = IMG_20251127_083058_00_389
+panorama_3B2A58FE_2907_D504_41C4_6087E9674A97.label = IMG_20251127_083135_00_390
+panorama_3B2A52B5_2907_F504_41B6_80287E94AA51.label = IMG_20251127_083211_00_391
+panorama_2C62D501_31E2_2043_41C6_76BE5115E050.label = IMG_20251127_090940_00_393
+panorama_2C6D5FC2_31E2_3FC0_41C6_3B2DA0D7816D.label = IMG_20251127_091038_00_394
+panorama_102E7489_31E2_6043_41B6_FD893C7A2D8B.label = IMG_20251127_091148_00_395
+panorama_0A2679EA_1E01_93B1_4194_809D90577B1C.label = IMG_20251127_092206_00_398
+panorama_0D9B8E40_1E01_F0F0_41AA_7ADBBA41EA9E.label = IMG_20251127_092315_00_400
+panorama_08DC6ECC_1E07_B1F0_41A0_1962B5BB8C64.label = IMG_20251127_092452_00_403
+panorama_0D9B95E4_1E01_93B1_418D_BAFE849E9D59.label = IMG_20251127_092523_00_404
+panorama_0D9A800D_1E01_7070_418E_9781E523EABC.label = IMG_20251127_092553_00_405
+panorama_0D9AA383_1E00_9070_419E_809EE29C549D.label = IMG_20251127_092702_00_407
+panorama_0D9A96CA_1E00_B1F0_41B1_7834BA8104D2.label = IMG_20251127_092820_00_409
+panorama_0D9AE4ED_1E00_F1B0_41A9_609B1B39F96A.label = IMG_20251127_092938_00_412
+panorama_0D9A994E_1E00_90F0_4187_E40DB1A820CA.label = IMG_20251127_093030_00_414
+panorama_0D9ABCB5_1E00_B193_41B4_85568FFECB7B.label = IMG_20251127_093145_00_416
+panorama_0D9A669B_1E00_9190_41B1_32CAE8D7AE38.label = IMG_20251127_093222_00_417
+panorama_0D99704F_1E03_708F_41AE_5EC44F4A43B9.label = IMG_20251127_093253_00_418
+panorama_0D99BA67_1E03_70B0_41B8_27F41F06011A.label = IMG_20251127_093330_00_419
+panorama_0D99845C_1E03_9090_4166_47F21C4C1F58.label = IMG_20251127_093356_00_420
+panorama_0D99AE73_1E03_9090_418A_E047959BD545.label = IMG_20251127_093426_00_421
+panorama_0D998836_1E03_B090_41B7_9AAEAC74C228.label = IMG_20251127_093506_00_422
+panorama_0D99F1FB_1E03_9390_4185_5908F46390FD.label = IMG_20251127_093736_00_423
+panorama_0D998C03_1E03_9070_41B0_C97729834D0E.label = IMG_20251127_093840_00_424
+panorama_0D99A65B_1E03_F090_41BD_92F812FAA06F.label = IMG_20251127_093911_00_425
+panorama_0D99E061_1E03_90B0_41A4_63B0B2A2D101.label = IMG_20251127_093950_00_426
+panorama_0D965A7B_1E03_9097_41B7_9034CB0EEE53.label = IMG_20251127_094044_00_427
+panorama_0D99B460_1E03_B0B0_41B8_98B1E824D4AC.label = IMG_20251127_094156_00_428
+panorama_0D967E34_1E03_B090_41B9_DE89FCBBDD71.label = IMG_20251127_094226_00_429
+panorama_0D99A808_1E03_9070_41A2_935B42F89E24.label = IMG_20251127_094257_00_430
+panorama_0D96A210_1E03_7090_4191_CC39061F6E8A.label = IMG_20251127_094326_00_431
+panorama_0D969BB2_1E03_7790_41B7_74342FFA9071.label = IMG_20251127_094356_00_432
+panorama_0D96A532_1E00_9090_41B4_85717EAFF0E9.label = IMG_20251127_094425_00_433
+panorama_0D96BED5_1E00_9193_41B7_7C8A304E7731.label = IMG_20251127_094458_00_434
+panorama_0D96E868_1E00_B0B0_41AB_DC6532EE57CA.label = IMG_20251127_094526_00_435
+panorama_0D96922B_1E00_90B7_41B8_158853A7B409.label = IMG_20251127_094552_00_436
+panorama_0D96DBE0_1E00_97B0_41A1_3C1B7A8147C2.label = IMG_20251127_094619_00_437
+panorama_0D9695A4_1E00_F3B1_41A1_F92550A35095.label = IMG_20251127_094653_00_438
+panorama_0D964F46_1E00_F0F0_41AB_2323E34A0308.label = IMG_20251127_094725_00_439
+panorama_0D9698E7_1E00_91BF_4192_C7DC93232FA0.label = IMG_20251127_094751_00_440
+panorama_0D9662AC_1E00_B1B1_41B7_79BCD65C6335.label = IMG_20251127_094822_00_441
+panorama_0D969C40_1E00_B0F0_41B7_908D55E7C6F2.label = IMG_20251127_094854_00_442
+panorama_0D966601_1E00_9073_41A1_FC52427E325A.label = IMG_20251127_094924_00_443
+panorama_0D968FA5_1E00_8FB3_41A4_C3EA3DCD64D0.label = IMG_20251127_094951_00_444
+panorama_0D97B937_1E01_7090_41B1_25425B28C7DA.label = IMG_20251127_095018_00_445
+panorama_0D97D35E_1E01_9090_4189_87061CD8B5CE.label = IMG_20251127_095044_00_446
+panorama_0D97CD02_1E01_9070_41B8_9B760C08D1E6.label = IMG_20251127_095121_00_447
+panorama_0D978663_1E01_B0B7_41BD_6D7CB3565872.label = IMG_20251127_095151_00_448
+panorama_0D97CFF3_1E01_8F97_419A_2CA4363C470B.label = IMG_20251127_095227_00_449
+panorama_0D97F996_1E01_9390_418D_64BBD1AD57EE.label = IMG_20251127_095300_00_450
+panorama_0D966318_1E01_F090_41B1_4E99B08F08A7.label = IMG_20251127_095330_00_451
+panorama_0D966CA9_1E01_F1B0_41A5_A5CFC7EB7E35.label = IMG_20251127_095402_00_452
+panorama_0D96165D_1E01_9090_41BC_42AF8E5D1C1B.label = IMG_20251127_095554_00_453
+panorama_0D967FCE_1E01_8FF0_41B3_3B70169C1443.label = IMG_20251127_095625_00_454
+panorama_0D96295F_1E01_B090_41A0_4266F534DC62.label = IMG_20251127_095658_00_455
+panorama_0D9662D0_1E01_9190_41BA_6628F438C164.label = IMG_20251127_095741_00_456
+panorama_0D962C61_1E01_90B3_41BC_3624CFC50F37.label = IMG_20251127_095844_00_457
+panorama_0D96D5F5_1E01_7390_418F_C77E5A348AC3.label = IMG_20251127_095918_00_458
+panorama_0D96FF96_1E00_8F90_41B4_F45D518AA682.label = IMG_20251127_095952_00_459
+panorama_0D96E96D_1E00_90B0_41B6_192213848E0D.label = IMG_20251127_100019_00_460
+panorama_0D960320_1E00_B0B0_4181_1349AA1B3E16.label = IMG_20251127_100050_00_461
+panorama_0D963CD2_1E00_B190_41B9_4D091787FDA5.label = IMG_20251127_100117_00_462
+panorama_0D967686_1E00_9070_41A1_CA1213991738.label = IMG_20251127_100141_00_463
+panorama_0D965018_1E00_F090_417E_895AAE7D1580.label = IMG_20251127_100204_00_464
+panorama_0D967998_1E00_F391_41BC_10CBC63282A6.label = IMG_20251127_100229_00_465
+panorama_0D96634C_1E00_90F0_41BA_B25415E0D27C.label = IMG_20251127_100256_00_466
+panorama_0D963CEF_1E00_91B0_41A9_48C952BA67C5.label = IMG_20251127_100326_00_467
+panorama_0D9636B3_1E00_B197_4195_7711F4422709.label = IMG_20251127_100402_00_468
+panorama_0D95D0EC_1E00_91B0_41BB_EB2892F0E518.label = IMG_20251127_100434_00_469
+panorama_0D962A8D_1E00_9070_41B6_089E4398F3E6.label = IMG_20251127_100504_00_470
+panorama_0D8A0432_1E1F_7090_41AE_99570D4EB4AE.label = IMG_20251127_100542_00_471
+panorama_0D8A1E05_1E1F_7073_41A0_98B571D8DA53.label = IMG_20251127_100633_00_472
+panorama_0D8A57A7_1E1F_9FBF_41A6_6C00E3DF94FF.label = IMG_20251127_100702_00_473
+panorama_0D8A114C_1E1F_B0F1_41B8_D55D50D632EC.label = IMG_20251127_100737_00_474
+panorama_0D8A4AFF_1E1F_B190_41A0_78C3CC6B966C.label = IMG_20251127_100808_00_475
+panorama_0D8A74A0_1E1F_91B1_41B3_E90C5DA0D2D4.label = IMG_20251127_100837_00_476
+panorama_0D8A4E33_1E1F_9090_4190_4F7BC93AA93A.label = IMG_20251127_100914_00_477
+panorama_0D8A27D5_1E1F_FF93_419D_97299A7F3400.label = IMG_20251127_100956_00_478
+panorama_0D8AD179_1E1F_9090_41B7_70810E07E13A.label = IMG_20251127_101230_00_479
+panorama_0D8A2B3C_1E1F_9091_41BA_D26CEE062EDC.label = IMG_20251127_101336_00_480
+panorama_0D8AC4AD_1E1F_B1B3_41B1_0D518D9BCF39.label = IMG_20251127_101406_00_481
+panorama_0D8ACE1D_1E1F_B093_41AC_159E8583318F.label = IMG_20251127_101440_00_482
+panorama_0D8AA7B0_1E1F_9F90_41B7_96CBDBB8B80A.label = IMG_20251127_101506_00_483
+panorama_0D8A3131_1E1F_7090_41A3_98B0DEF114C9.label = IMG_20251127_101539_00_484
+panorama_0D8A7AD5_1E1F_7190_41B2_423A00C36198.label = IMG_20251127_101613_00_485
+panorama_0D8A44A9_1E00_91B0_41B3_5F35A49D0FB7.label = IMG_20251127_101636_00_486
+panorama_0D8BBE4B_1E00_90F0_4194_3B5345293B24.label = IMG_20251127_101707_00_487
+panorama_0D8A47EE_1E00_BFB0_41A9_5CFD40EA0A7C.label = IMG_20251127_101742_00_488
+panorama_0D8BA1B1_1E00_9390_41A7_6F61671B0E95.label = IMG_20251127_101815_00_489
+panorama_0D8A5B86_1E00_9071_41A3_3914C17FBFDF.label = IMG_20251127_101844_00_490
+panorama_0D8BF56C_1E00_F0B1_4187_24E21C58D49F.label = IMG_20251127_101908_00_491
+panorama_0D8B8F31_1E00_F090_41AB_552087BDD658.label = IMG_20251127_102115_00_492
+panorama_0D8BA8E6_1E00_91B0_4172_F68872BC4618.label = IMG_20251127_102150_00_493
+panorama_0D8B82EA_1E00_B1B0_41B8_F312E66437CE.label = IMG_20251127_102216_00_494
+panorama_0D8B6CD0_1E00_B190_41BD_7900C4D3234A.label = IMG_20251127_102246_00_495
+panorama_0D8BA6E7_1E00_91B0_41A3_579C2F1D3EA2.label = IMG_20251127_102316_00_496
+panorama_0D8A90CD_1E01_71F0_4181_D3F309E917EF.label = IMG_20251127_102358_00_497
+panorama_0D8A7A5D_1E01_7090_41B6_30649BE46543.label = IMG_20251127_102429_00_498
+panorama_0D8AA411_1E01_9090_4184_DD4E2942FA5F.label = IMG_20251127_102556_00_499
+panorama_0D8ABD72_1E01_9090_41B6_9CB7AA9A9DE0.label = IMG_20251127_102624_00_500
+panorama_0D8AD713_1E01_B097_41AD_2FA5D814013D.label = IMG_20251127_102701_00_501
+panorama_0D8AD0FB_1E01_9197_41AA_CDB6D4797B91.label = IMG_20251127_102801_00_502
+panorama_0D8D2A6A_1E01_90B0_418D_24FE042AA420.label = IMG_20251127_102834_00_503
+panorama_0D8D5493_1E01_F190_41A7_4534053801E6.label = IMG_20251127_102907_00_504
+panorama_0D8D6E35_1E01_F090_41B0_50706B02AAA3.label = IMG_20251127_102938_00_505
+panorama_0D8AA7C6_1E01_9FF0_41A8_B77CCE8D901F.label = IMG_20251127_103005_00_506
+panorama_0D8D5148_1E01_B0F0_41B9_EF46FAC92928.label = IMG_20251127_103031_00_507
+panorama_0D8D4AFE_1E01_B190_41A0_11416066CFDF.label = IMG_20251127_103058_00_508
+panorama_0D8D34AD_1E01_91B0_41B4_54EE13CADFA4.label = IMG_20251127_103133_00_509
+panorama_0BF7D7F6_1E00_FF90_41B0_C2A298E25F49.label = IMG_20251127_105323_00_513
+panorama_0BF7FB59_1E00_9090_41AA_CF8B51259A8A.label = IMG_20251127_105433_00_515
+panorama_0BF7DE8E_1E00_B070_41A9_BFE0B1060693.label = IMG_20251127_105549_00_517
+panorama_0BF641F8_1E01_7390_41BD_6A7D9CE20B03.label = IMG_20251127_105702_00_519
+panorama_0BF65BA7_1E01_77BF_41B6_3B3A69EFEBAC.label = IMG_20251127_105733_00_520
+
+## Skin
+
+### Botón
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0_mobile.label = NOSOTROS
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0.label = NOSOTROS
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145_mobile.label = NUESTRA WEB
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145.label = Nuestra WEb
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98.label = UBICACIÓN
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98_mobile.label = UBICACIÓN
+Button_221B5648_0C06_E5FD_4198_40C786948FF0.label = lorem ipsum
+Button_221B5648_0C06_E5FD_4198_40C786948FF0_mobile.label = lorem ipsum
+
+### Etiqueta
+Label_0DD1AF09_1744_0507_41B4_9F5A60B503B2.text = Distribuidor Oficial de TON a.s. en Chile
+Label_0DD1AF09_1744_0507_41B4_9F5A60B503B2_mobile.text = Distribuidor Oficial de TON a.s. en Chile
+Label_0DD14F09_1744_0507_41AA_D8475423214A_mobile.text = Thonet
+Label_0DD14F09_1744_0507_41AA_D8475423214A.text = Thonet
+Label_5614F587_47EB_EBBB_41D0_1CD4958525C2.text = ®
+Label_5FD5960A_4DBC_C5F4_41BC_B812B0BF9822.text = ®
+
+### Imágen
+Image_1B99DD00_16C4_0505_41B3_51F09727447A.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_es.png
+Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile_es.png
+Image_5C0AB391_4DE9_221B_41CD_ACC1F3D94403.url = skin/Image_5C0AB391_4DE9_221B_41CD_ACC1F3D94403_es.jpg
+Image_61E098A1_4803_1BBA_41C0_8F27C7872969.url = skin/Image_61E098A1_4803_1BBA_41C0_8F27C7872969_es.jpg
+
+### Texto Multilínea
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="line-height:100%;text-align:left;font-size:12.222222222222218vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:12.22vmin;font-family:'Bebas Neue Bold';">thonet</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.56vmin;font-family:'Bebas Neue Bold';">fabricado a mano por generaciones</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.56vmin;font-family:'Bebas Neue Bold';">sillas de madera originales diseño, fabricación y certificación europea</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.56vmin;font-family:'Bebas Neue Bold';">+ de 160 años de trayectoria </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.555555555555555vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.56vmin;font-family:'Bebas Neue Bold';">hasta 10 años de garantía. </SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.73vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:3.611111111111111vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Ponemos a su disposición mobiliario de madera de la más alta calidad proveniente de la prestigiosa empresa TON a.s., situada en la República Checa.  </SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:3.611111111111111vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Nuestra presencia por más de 30 años en Chile constituye un indiscutible aporte al mercado nacional. Nuestros productos van destinados al rubro hotelero, gastronómico y para el hogar. Contamos con más de doscientos modelos para elegir. Esperamos su visita para ofrecerle una atención personalizada y sorprenderlo con lo tradicional y lo contemporáneo de la producción de TON a.s.</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.760000000000005vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.67vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">UBICACIÓN</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.86vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.39vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:'Bebas Neue Bold';">Los Herreros 8732, La Reina</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.39vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:'Bebas Neue Bold';">Region Metropolitana DE SANTIAGO</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">Horarios de atención:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">Lunes a Viernes</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">8:00 a 17:30 horas</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.77vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:0.77vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">Contáctanos:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">+56 9 8409 9232</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">+56 9 4211 8167</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">+56 9 3417 0359</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.17vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.1707670043415357vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.17vmin;">contacto@thonet.cl</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:12.802694444444445vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:12.8vmin;font-family:'Bebas Neue Bold';">UBICACIÓN</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.57vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:6.506916666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.51vmin;font-family:'Bebas Neue Bold';">Los Herreros 8732, La Reina</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.506916666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.51vmin;font-family:'Bebas Neue Bold';">Region Metropolitana DE SANTIAGO</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.73vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">Horarios de atención:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">Lunes a Viernes</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">8:00 a 17:30 horas</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.48vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.48vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">Contáctanos:</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">+56 9 8409 9232</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">+56 9 4211 8167</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">+56 9 3417 0359</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.17vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.48vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.16666666666667vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.17vmin;">contacto@thonet.cl</SPAN></SPAN></DIV></div>
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:44px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:44px;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="line-height:100%;text-align:left;font-size:44px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:44px;font-family:'Bebas Neue Bold';">thonet</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:20px;font-family:'Bebas Neue Bold';">fabricado a mano por generaciones</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:20px;font-family:'Bebas Neue Bold';">sillas de madera originales diseño, fabricación y certificación europea</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:20px;font-family:'Bebas Neue Bold';">+ de 160 años de trayectoria </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:20px;font-family:'Bebas Neue Bold';">hasta 10 años de garantía. </SPAN></SPAN></DIV><p STYLE="margin:0; line-height:9.81px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:5.32px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:13px;">Ponemos a su disposición mobiliario de madera de la más alta calidad proveniente de la prestigiosa empresa TON a.s., situada en la República Checa.  </SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:13px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:13px;">Nuestra presencia por más de 30 años en Chile constituye un indiscutible aporte al mercado nacional. Nuestros productos van destinados al rubro hotelero, gastronómico y para el hogar. Contamos con más de doscientos modelos para elegir. Esperamos su visita para ofrecerle una atención personalizada y sorprenderlo con lo tradicional y lo contemporáneo de la producción de TON a.s.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:15.89px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:5.32px;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:10.57px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:5.32px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Sin Título 2
